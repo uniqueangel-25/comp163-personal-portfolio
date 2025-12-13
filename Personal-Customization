@@ -128,6 +128,6 @@ print("Your stress level:", stress_level, "\n")
 # Strings, lists, tuples, sets, dictionaries
 current_courses = ["COMP 163", "MGMT 110", "MISC 305", "MATH 131"]  
 completed_courses = ["Biology", "Chemistry", "Calculus", "Spanish II", "History"]  
-emergency_contact = ("Mom", "Jane Doe", "777-555-9999")  
+emergency_contact = ("Mom", "Keyshia Drake", "777-555-9999")  
 current_skills = {"Python basics", "Adobe", "Problem solving", "Time management", "Data analysis"}  
 course_credits = {"COMP 163": 3, ""MGMT 110": 3, "MISC305": 3, "MATH 131": 3}  
